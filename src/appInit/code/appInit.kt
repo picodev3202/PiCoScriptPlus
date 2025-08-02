@@ -9,7 +9,7 @@ object appInit : NodeItems() {
     class Template {
         open class suit_board_code : NodeItems.General() {
             val board_code = _Py({ of(type.BoardCode) })
-            val code = _____KtJv({ of(type.JvKt) depends on(src.appInit.lib.dev_project, library.jSerialComm_2_11_2) })
+            val code = _____KtJv({ of(type.JvKt) depends on(srcOf.main_object, library.jSerialComm_2_11_2) })
         }
 
         open class SimpleApp(private val lib: Lib = Lib()) : NodeItems.Kt({ of(type.KtCode) depends on(lib.one, lib.two) }) {
