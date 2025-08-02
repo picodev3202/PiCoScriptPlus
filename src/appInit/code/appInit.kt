@@ -7,6 +7,11 @@
 )
 object appInit : NodeItems() {
     class Template {
+        open class suit_board_code : NodeItems.General() {
+            val board_code = _Py({ of(type.BoardCode) })
+            val code = _____KtJv({ of(type.JvKt) depends on(src.appInit.lib.dev_project, library.jSerialComm_2_11_2) })
+        }
+
         open class SimpleApp(private val lib: Lib = Lib()) : NodeItems.Kt({ of(type.KtCode) depends on(lib.one, lib.two) }) {
             class Lib : NodeItems.General() {
                 val one = ___Kt({ of(type.KtCode) })
@@ -54,6 +59,8 @@ object appInit : NodeItems() {
     }
 
     object library {
+        val jSerialComm_2_11_2 = _Library("jSerialComm-2.11.2") // https://github.com/Fazecast/jSerialComm/releases/tag/v2.11.2
+
         val ide_lib = _____l - Library("ide_lib")
     }
 
@@ -71,6 +78,9 @@ object appInit : NodeItems() {
 
     object src : NodeItems.SrcPlace() {
         val appInit = _____l - Template.appInit()
+
+        object board_code_01 : Template.suit_board_code()
+        object board_code_02 : Template.suit_board_code()
     }
 
     @JvmStatic
