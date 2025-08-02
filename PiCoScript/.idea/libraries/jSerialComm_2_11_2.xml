@@ -1,0 +1,11 @@
+<component name="libraryTable">
+  <library name="jSerialComm-2.11.2">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../../pi_co_envs/wwgen/jSerialComm/jSerialComm-2.11.2.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="jar://$PROJECT_DIR$/../../pi_co_envs/wwgen/jSerialComm/jSerialComm-2.11.2-sources.jar!/" />
+    </SOURCES>
+  </library>
+</component>
