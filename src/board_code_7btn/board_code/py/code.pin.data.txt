@@ -1,0 +1,2 @@
+abcdef
+openssl rand -hex 240 a

@@ -79,8 +79,8 @@ object appInit : NodeItems() {
     object src : NodeItems.SrcPlace() {
         val appInit = _____l - Template.appInit()
 
-        object board_code_01 : Template.suit_board_code()
-        object board_code_02 : Template.suit_board_code()
+        object board_code_4btn : Template.suit_board_code()
+        object board_code_7btn : Template.suit_board_code()
     }
 
     @JvmStatic
